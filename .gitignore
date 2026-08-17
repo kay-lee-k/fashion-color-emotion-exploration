@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Raw fashion product image dataset — large, regenerable/re-collectible.
+TOP/
+BOTTOM/
+OUTER/
+DRESS/
+test/
