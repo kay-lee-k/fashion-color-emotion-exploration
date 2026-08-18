@@ -1,8 +1,10 @@
-# Fashion Color-Emotion Classification (Early Exploration)
+# Fashion Color-Emotion Classification
 
-An early-stage exploration of linking clothing color to emotional/aesthetic keywords (e.g. "warmth," "neutral," "sophisticated") — dominant-color extraction from product images, a color→emotion classifier, and a prototype Flask API for serving predictions.
+Research code from a government-funded SME technology development project (Korean Ministry of SMEs and Startups, 중소벤처기업부) building a generative-AI "virtual showroom" system for automated fashion lookbook generation, in collaboration with a multi-brand fashion e-commerce company. This repo covers the color-analysis component: linking clothing color to emotional/aesthetic keywords (e.g. "warmth," "neutral," "sophisticated") — dominant-color extraction from product images, a color→emotion classifier, and a prototype API for serving predictions. The production version of this feature was implemented in TensorFlow.js; this repo holds the Python-side research and modeling work behind it.
 
-This is an earlier, exploratory precursor to the more complete [color-sentiment-fashion-ai](../color-sentiment-fashion-ai) project (CLIP embeddings, conformal prediction, SHAP interpretability, written paper). This repo captures the initial approach — plain color extraction + a data-dictionary-driven color/emotion mapping — before that project moved to CLIP-based multi-modal features.
+This research is being written up as *"Color Extraction and Clustering Methods for Sentiment Analysis of Fashion Items: Comparing Machine Learning Methodologies"* (Y. Kim, J. Lee — manuscript in preparation), which benchmarks 8 color-extraction/clustering methodology combinations (2 libraries × 4 ML algorithms) by Silhouette Coefficient, then trains a feed-forward neural net on the resulting color features against brand merchandisers' emotion-keyword scores (evaluated by MAE, MSE, RMSE, Pearson correlation).
+
+This is an earlier, exploratory precursor to the more complete [color-sentiment-fashion-ai](../color-sentiment-fashion-ai) project (CLIP embeddings, conformal prediction, SHAP interpretability), which develops the same research direction further with multi-modal features.
 
 ## Notebooks
 
